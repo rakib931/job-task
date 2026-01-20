@@ -36,8 +36,8 @@ export default function Navbar() {
             <Link href="/services" className="hover:text-gray-300">
               Services
             </Link>
-            <Link href="/contact" className="hover:text-gray-300">
-              Contact
+            <Link href="/auth/register" className="hover:text-gray-300">
+              Register
             </Link>
           </div>
 
